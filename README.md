@@ -1,8 +1,5 @@
 
-
-**Solution branch - master**
-
-# Capstone4- An-online-shop-project-helmchart-microservices
+# A kubernetes Project using Helmchart and Microservices
 
 I have deployed a microservices demo-project into a Linode LKE cluster. The project is an online boutique shop forked from 
 a Google provided repo. How all the mocroservices are connected to each other is crucial to understand for the connection-flow.
@@ -14,7 +11,7 @@ I have followed the DevOps best practices for production and security in this pr
 - Reddis
 - Kubernetes
 - Linux
-- Helm
+- Helmchart
 
 
 ## I learned the following from this project:
